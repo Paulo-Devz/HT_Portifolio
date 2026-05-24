@@ -1,0 +1,122 @@
+{
+  "firebase": {
+    "databaseURL": "https://portifolio-f05c1-default-rtdb.firebaseio.com"
+  },
+  "profile": {
+    "name": "Paulo Vitor",
+    "title": "Designer Gráfico",
+    "subtitle": "Designer Gráfico Iniciante | Social Media & Design para Negócios",
+    "bio": "Designer Gráfico Iniciante, formado em Informática (2 anos) com 5 meses de especialização em Photoshop. Crio posts e stories para Instagram, thumbnails, banners para lojas, melhoria de imagens de produtos e materiais para pequenos negócios. Preços acessíveis, entrega rápida e revisões inclusas.",
+    "photo": "src/photo.png",
+    "github": "",
+    "linkedin": "",
+    "instagram": "https://www.instagram.com/paulovt022",
+    "email": "paulovitor.dev1@gmail.com"
+  },
+  "skills": [
+    { 
+      "name": "Photoshop", 
+      "icon": "✦", 
+      "desc": "Edição avançada, manipulação de imagens, criação de posts, banners e tratamento de fotos de produtos." 
+    },
+    { 
+      "name": "Social Media Design", 
+      "icon": "✦", 
+      "desc": "Criação de posts, stories e carrosséis para Instagram e Facebook." 
+    },
+    { 
+      "name": "Tratamento de Imagens", 
+      "icon": "✦", 
+      "desc": "Melhoria de fotos de produtos (fundo branco, correção de cor, luz e sombra)." 
+    },
+    { 
+      "name": "Design para Negócios", 
+      "icon": "✦", 
+      "desc": "Banners, cartazes, materiais promocionais e pacotes para lojas." 
+    }
+  ],
+  "certifications": [
+    { "title": "Design Gráfico Completo", "platform": "Udemy", "year": "2024", "img": "src/certifications/informatica.png" }
+  ],
+  "projects": [
+    {
+      "title": "Social Media — Academia FitZone",
+      "category": "Social Media",
+      "desc": "Pacote de posts e stories para Instagram com identidade visual coesa e foco em engajamento.",
+      "youtube": "",
+      "img": "",
+      "behance": ""
+    },
+    {
+      "title": "Café Semente — Identidade Visual",
+      "category": "Branding",
+      "desc": "Criação de logo, paleta de cores e aplicações básicas para cafeteria artesanal.",
+      "youtube": "",
+      "img": "",
+      "behance": ""
+    },
+    {
+      "title": "Melhoria de Produtos — Loja de Roupas",
+      "category": "Edição de Imagens",
+      "desc": "Tratamento de 15 fotos de produtos: fundo branco, correção de cor e iluminação.",
+      "youtube": "",
+      "img": "",
+      "behance": ""
+    },
+    {
+      "title": "Banners Promocionais — Barbearia Corte & Arte",
+      "category": "Design para Negócios",
+      "desc": "Criação de banners para Instagram e impressos para promoção da barbearia.",
+      "youtube": "",
+      "img": "",
+      "behance": ""
+    },
+    {
+      "title": "Catálogo Digital — Movelaria Pinheiro",
+      "category": "Editorial",
+      "desc": "Diagramação simples de catálogo digital com fotos tratadas.",
+      "youtube": "",
+      "img": "",
+      "behance": ""
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Básico Social",
+      "tag": "Para quem está começando",
+      "price": "R$ 115",
+      "highlight": false,
+      "items": [
+        "5 posts + 5 stories",
+        "Revisão inclusa",
+        "Entrega em até 5 dias úteis"
+      ],
+      "cta": "Solicitar"
+    },
+    {
+      "name": "Intermediário Social",
+      "tag": "Mais escolhido",
+      "price": "R$ 195",
+      "highlight": true,
+      "items": [
+        "10 posts + 10 stories",
+        "2 rodadas de revisão",
+        "Entrega em até 8 dias úteis"
+      ],
+      "cta": "Solicitar"
+    },
+    {
+      "name": "Pacote Loja",
+      "tag": "Ideal para Comércio",
+      "price": "R$ 390",
+      "highlight": false,
+      "items": [
+        "10 posts/stories",
+        "10 fotos de produtos editadas",
+        "3 banners ou cartazes",
+        "Entrega em até 10 dias"
+      ],
+      "cta": "Solicitar"
+    }
+  ]
+}
